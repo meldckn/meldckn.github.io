@@ -26,6 +26,7 @@ bodyClass: page-piece
         <div><dt>Year</dt><dd>{{ year or "—" }}</dd></div>
         <div><dt>Materials</dt><dd>{{ materials or "—" }}</dd></div>
         <div><dt>Size</dt><dd>{{ dimensions or "—" }}</dd></div>
+        {% if collaborators %}<div><dt>Collaborators</dt><dd>{{ collaborators if collaborators is string else collaborators | join(", ") }}</dd></div>{% endif %}
       </dl>
     </div>
   </div>

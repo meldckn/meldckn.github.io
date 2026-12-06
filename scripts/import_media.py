@@ -54,7 +54,7 @@ PIECES = [
      ["cullyturtle-repaint", "cullytortoise-"]),
     ("cully-turtles-original-paint", "Cully Turtles (original paint)", "large",
      "cullyturtles-originalpaint", ["cullyturtles-originalpaint-"]),
-    ("wyeast-turtle", "Wy'east Turtle", "large", "wyeastturtle", ["wyeastturtle-"]),
+    ("wyeast-tortoise", "Wy'East Tortoise", "large", "wyeastturtle", ["wyeastturtle-"]),
     ("cully-rabbit", "Cully Rabbit", "large", "cullyrabbit-5", ["cullyrabbit"]),
     ("bubbles", "Bubbles", "large", "bubbles", ["bubbles-"]),
 ]

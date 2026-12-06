@@ -171,7 +171,7 @@ button { font: inherit; color: inherit; }
 .piece-meta { margin: 28px 0 0; font-size: 13px; }
 .piece-meta div { display: flex; gap: 16px; padding: 7px 0; border-top: 1px solid var(--rule); }
 .piece-meta div:last-child { border-bottom: 1px solid var(--rule); }
-.piece-meta dt { width: 80px; flex: none; color: var(--muted); }
+.piece-meta dt { width: 96px; flex: none; color: var(--muted); }
 .piece-meta dd { margin: 0; }
 
 .hero-btn, .rail-item {
